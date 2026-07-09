@@ -1,0 +1,13 @@
+{
+  "note": "Starter list read by the 'Digitize Mail' and 'Rename or Move Mail' Shortcuts to populate their dropdown menus. Copy this file into your iCloud Drive/Mail Digitizer folder and edit the two arrays below as needed. The Shortcuts also append to this file automatically whenever you pick 'Other (type new)' in a menu, so it grows on its own -- manual edits are just for cleanup or bulk changes.",
+  "companies": [
+    "Chase",
+    "PG&E",
+    "Mortgage Co",
+    "County Tax Assessor"
+  ],
+  "properties": [
+    "Main St",
+    "Oak Ave"
+  ]
+}
