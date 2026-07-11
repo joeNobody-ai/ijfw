@@ -99,7 +99,12 @@ installer/templates/
 # disabled or from a sub-directory.
 .cursor/
 .codex/
-.claude/
+# .claude/* (not .claude/) so the two web-session-hook files below can be
+# un-ignored -- git can't re-include a path whose parent directory is itself
+# excluded, only individually-excluded entries.
+.claude/*
+!.claude/settings.json
+!.claude/hooks/
 .windsurfrules
 .github/copilot-instructions.md
 mcp-server/.github/
